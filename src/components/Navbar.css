@@ -1,0 +1,54 @@
+.navbar{
+    height:70px;
+    background:#1565C0;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+    list-style:none;
+    align-items:center;
+}
+
+.menu li{
+    cursor:pointer;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#FFD54F;
+}
+
+.login-btn{
+    border:none;
+    background:white;
+    color:#1565C0;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#FFD54F;
+}

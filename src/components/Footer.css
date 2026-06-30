@@ -1,0 +1,15 @@
+.footer{
+    margin-top:80px;
+    background:#1565C0;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.footer h2{
+    margin-bottom:10px;
+}
+
+.footer p{
+    margin-bottom:10px;
+}
